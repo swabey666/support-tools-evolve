@@ -83,7 +83,7 @@
         ]
     },
     {
-        "name": "XM1040",
+        "name": "XM1014",
         "elements": [
             { "weapon_id": 25, "price": 100000, "name": "Blaze Orange", "rarity": 0 },
             { "weapon_id": 25, "price": 150000, "name": "Bone-Machine", "rarity": 0 },
@@ -93,6 +93,7 @@
             { "weapon_id": 25, "price": 1000000, "name": "Vines", "rarity": 1 },
             { "weapon_id": 25, "price": 2000000, "name": "Xoxo", "rarity": 2 },
             { "weapon_id": 25, "price": 1000000, "name": "Ziggy", "rarity": 1 },
+            { "weapon_id": 25, "price": 300000, "name": "Elegant Vines", "rarity": 0 },
             { "weapon_id": 25, "price": 200000, "name": "Watchdog", "rarity": 0 },
             { "weapon_id": 25, "price": 100000, "name": "Canvas Cloud", "rarity": 0 },
             { "weapon_id": 25, "price": 150000, "name": "Gum Wall Camo", "rarity": 0 },
@@ -137,7 +138,7 @@
             { "weapon_id": 29, "price": 1000000, "name": "Liquidation", "rarity": 2 },
             { "weapon_id": 29, "price": 700000, "name": "Necro", "rarity": 1 },
             { "weapon_id": 29, "price": 100000, "name": "Oxide Oasis", "rarity": 0 },
-            { "weapon_id": 29, "price": 800000, "name": "Phosphor", "rarity": 1 },
+            { "weapon_id": 29, "price": 200000, "name": "Phosphor", "rarity": 1 },
             { "weapon_id": 29, "price": 150000, "name": "Neon Squeezer", "rarity": 0 },
             { "weapon_id": 29, "price": 100000, "name": "Nitro", "rarity": 0 },
             { "weapon_id": 29, "price": 900000, "name": "Statics", "rarity": 1 },
@@ -176,7 +177,7 @@
             { "weapon_id": 30, "price": 78740, "name": "Baroque Purple", "rarity": 0 },
             { "weapon_id": 30, "price": 78740, "name": "Black Laminate", "rarity": 0 },
             { "weapon_id": 30, "price": 78740, "name": "Blue Laminate", "rarity": 0 },
-            { "weapon_id": 30, "price": 314961, "name": "Cartele", "rarity": 0 },
+            { "weapon_id": 30, "price": 314961, "name": "Cartel", "rarity": 0 },
             { "weapon_id": 30, "price": 4724409, "name": "Case Hardened", "rarity": 2 },
             { "weapon_id": 30, "price": 472441, "name": "Elite build", "rarity": 0 },
             { "weapon_id": 30, "price": 78740, "name": "Emerald Pinstripe", "rarity": 0 },
@@ -337,5 +338,5 @@
         ]
     }
   ],
-  "version": 2
+  "version": 3
 }

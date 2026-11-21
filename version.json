@@ -2,7 +2,7 @@
   "script_version": "2.0",
   "script_version_number": 13,
   "datasets": {
-    "accessories": 9,
+    "accessories": 10,
     "businesses": 1,
     "commands": 9,
     "costumes": 1,
@@ -13,9 +13,9 @@
     "items": 2,
     "jobs": 2,
     "skins": 6,
-    "vehicles": 8,
+    "vehicles": 9,
     "weapons": 1,
-    "weapon_skins": 2,
+    "weapon_skins": 3,
     "mm": 2,
     "mm_launcher": 3,
     "website": 1

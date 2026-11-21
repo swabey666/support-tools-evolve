@@ -17,6 +17,13 @@
     {
       "bone": 0,
       "id": 339,
+      "name": "Katana R",
+      "price": 25000000,
+      "ru_name": "Катана справа"
+    },
+    {
+      "bone": 0,
+      "id": 339,
       "name": "Katana L",
       "price": 25000000,
       "ru_name": "Катана слева"
@@ -36,11 +43,32 @@
       "ru_name": "Молотов"
     },
     {
+      "bone": 6,
+      "id": 348,
+      "name": "Deagle Left",
+      "price": 12500000,
+      "ru_name": "Дигл на левой ноге"
+    },
+    {
       "bone": 7,
       "id": 348,
       "name": "Deagle Right",
       "price": 12500000,
       "ru_name": "Дигл на правой ноге"
+    },
+    {
+      "bone": 0,
+      "id": 350,
+      "name": "Sawnoff L",
+      "price": 2500000,
+      "ru_name": "Обрез 1"
+    },
+    {
+      "bone": 0,
+      "id": 350,
+      "name": "Sawnoff R",
+      "price": 2500000,
+      "ru_name": "Обрез 2"
     },
     {
       "bone": 0,
@@ -55,6 +83,13 @@
       "name": "Micro-Uzi",
       "price": 9500000,
       "ru_name": "Micro-Uzi"
+    },
+    {
+      "bone": 0,
+      "id": 355,
+      "name": "AK-47 R",
+      "price": 25000000,
+      "ru_name": "АК-47 Справа"
     },
     {
       "bone": 0,
@@ -146,6 +181,13 @@
       "name": "Medic Heart",
       "price": 5000000,
       "ru_name": "Сердце на грудь"
+    },
+    {
+      "bone": 0,
+      "id": 1254,
+      "name": "R. Cherep",
+      "price": 2000000,
+      "ru_name": "Череп на правом плече"
     },
     {
       "bone": 0,
@@ -1535,6 +1577,20 @@
       "name": "A snowman on a stick R",
       "price": 1000000,
       "ru_name": "Снеговик на палочке R"
+    },
+    {
+      "bone": 4,
+      "id": 11969,
+      "name": "A snowman on a stick L",
+      "price": 1000000,
+      "ru_name": "Снеговик на палочке L"
+    },
+    {
+      "bone": 5,
+      "id": 11970,
+      "name": "The Snow Maidens wand R",
+      "price": 1000000,
+      "ru_name": "Волшебная палочка Снегурочки R"
     },
     {
       "bone": 4,
@@ -6216,6 +6272,13 @@
       "ru_name": "Украшенный меч R"
     },
     {
+      "bone": 5,
+      "id": 14171,
+      "name": "Pumpkin Staff",
+      "price": 2800000,
+      "ru_name": "Тыквенный посох"
+    },
+    {
       "bone": 1,
       "id": 14172,
       "name": "Pumpkin Head",
@@ -6230,6 +6293,13 @@
       "ru_name": "Тыквенный ободок"
     },
     {
+      "bone": 16,
+      "id": 14174,
+      "name": "Pumpkin Choker",
+      "price": 1574803,
+      "ru_name": "Тыквенный чокер"
+    },
+    {
       "bone": 1,
       "id": 14175,
       "name": "Halloween Stump",
@@ -6237,11 +6307,74 @@
       "ru_name": "Опен на Хэллоуин"
     },
     {
+      "bone": 3,
+      "id": 14176,
+      "name": "Chibi",
+      "price": 2362205,
+      "ru_name": "Игрушка на плечо Чиби"
+    },
+    {
+      "bone": 0,
+      "id": 14177,
+      "name": "Mantle of the Cinder Baron",
+      "price": 7874016,
+      "ru_name": "Мантия барона"
+    },
+    {
+      "bone": 1,
+      "id": 14178,
+      "name": "Hat Stump",
+      "price": 3937008,
+      "ru_name": "Шляпник"
+    },
+    {
+      "bone": 1,
+      "id": 14179,
+      "name": "Cowboy Hat Skull",
+      "price": 3937008,
+      "ru_name": "Белая шляпа череп"
+    },
+    {
       "bone": 1,
       "id": 14180,
       "name": "Skull With Hat",
       "price": 2362205,
       "ru_name": "Маска черепа"
+    },
+    {
+      "bone": 3,
+      "id": 14181,
+      "name": "Character Witch",
+      "price": 2362205,
+      "ru_name": "Игрушка на плечо Ведьма"
+    },
+    {
+      "bone": 3,
+      "id": 14182,
+      "name": "Skull Cupcake",
+      "price": 2362205,
+      "ru_name": "Игрушка на плечо Кекс с черепом"
+    },
+    {
+      "bone": 5,
+      "id": 14183,
+      "name": "Creepy Stits",
+      "price": 6299212,
+      "ru_name": "Сумка Жуткие ститы"
+    },
+    {
+      "bone": 0,
+      "id": 14184,
+      "name": "Armor Fut White",
+      "price": 3937008,
+      "ru_name": "Бронежилет Fut"
+    },
+    {
+      "bone": 0,
+      "id": 14185,
+      "name": "Whispers of the Damned Wings",
+      "price": 11811024,
+      "ru_name": "Шепот проклятых крыльев"
     },
     {
       "bone": 0,
@@ -7254,6 +7387,13 @@
     {
       "bone": 0,
       "id": 19142,
+      "name": "Police Armour",
+      "price": 1000000,
+      "ru_name": "Полицейский бронежилет"
+    },
+    {
+      "bone": 0,
+      "id": 19142,
       "name": "Police Armour2",
       "price": 6000000,
       "ru_name": "Полицейский бронежилет2"
@@ -7693,5 +7833,5 @@
       "ru_name": "Рация"
     }
   ],
-  "version": 9
+  "version": 10
 }

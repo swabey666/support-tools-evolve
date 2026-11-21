@@ -3811,6 +3811,16 @@
       "type": 0
     },
     {
+      "class": "Фуры",
+      "id": 12669,
+      "name": "Kenworth W900",
+      "price": 43307087,
+      "replacement": 515,
+      "speed": 83,
+      "trunk": 0,
+      "type": 0
+    },
+    {
       "class": "E",
       "id": 12670,
       "name": "Brabus 700 AMG E53",
@@ -3881,5 +3891,5 @@
       "type": 0
     }
   ],
-  "version": 8
+  "version": 9
 }
