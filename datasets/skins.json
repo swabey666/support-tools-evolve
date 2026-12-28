@@ -2564,7 +2564,7 @@
       "fraction": "Гражданский",
       "gender": "Мужской",
       "id": 13909,
-      "name": "Сlaude",
+      "name": "Claude",
       "price": 19685040,
       "replacement": 299
     },
@@ -3119,7 +3119,39 @@
       "name": "Raven Scarlett",
       "price": 19685040,
       "replacement": 91
+    },
+    {
+      "fraction": "Гражданский",
+      "gender": "Мужской",
+      "id": 13986,
+      "name": "Levi Morgan",
+      "price": 19685040,
+      "replacement": 299
+    },
+    {
+      "fraction": "Гражданский",
+      "gender": "Мужской",
+      "id": 13987,
+      "name": "Tony",
+      "price": 19685040,
+      "replacement": 62
+    },
+    {
+      "fraction": "Гражданский",
+      "gender": "Женский",
+      "id": 13988,
+      "name": "Morrigan Light",
+      "price": 19685040,
+      "replacement": 195
+    },
+    {
+      "fraction": "Гражданский",
+      "gender": "Женский",
+      "id": 13989,
+      "name": "Aurelia Cross",
+      "price": 19685040,
+      "replacement": 216
     }
   ],
-  "version": 6
+  "version": 7
 }

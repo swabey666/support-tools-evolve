@@ -197,7 +197,7 @@
       "ru_name": "Череп на левом плече"
     },
     {
-      "bone": 0,
+      "bone": 4,
       "id": 1544,
       "name": "Bottle",
       "price": 1000000,
@@ -456,7 +456,7 @@
       "ru_name": "Маска «Железный человек»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11810,
       "name": "Squid game shoulder toy",
       "price": 6299212,
@@ -470,7 +470,7 @@
       "ru_name": "Золотой АК-47 (левый)"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11812,
       "name": "Wednesday shoulder toy",
       "price": 6299212,
@@ -480,9 +480,9 @@
       "backpack_lvl": 3,
       "bone": 0,
       "id": 11813,
-      "name": "Backpack Louis Vuitton 1",
+      "name": "Backpack Louis Vuitton 3",
       "price": 11811024,
-      "ru_name": "Рюкзак «Louis Vuitton» 1"
+      "ru_name": "Рюкзак «Louis Vuitton» 3"
     },
     {
       "backpack_lvl": 3,
@@ -882,7 +882,7 @@
       "ru_name": "Маска Далласа из «Payday 2»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11870,
       "name": "Ghost shoulder toy",
       "price": 3937008,
@@ -1008,7 +1008,7 @@
       "ru_name": "Маска «Hotline Miami»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11888,
       "name": "Vault Boy shoulder toy",
       "price": 1574803,
@@ -1043,7 +1043,7 @@
       "ru_name": "Маска «Билли»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11893,
       "name": "Deadpool shoulder toy",
       "price": 11811024,
@@ -1078,14 +1078,14 @@
       "ru_name": "Золотой М4 (правый)"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11898,
       "name": "Super Craig shoulder toy",
       "price": 1574803,
       "ru_name": "Игрушка на плечо «Супер Крейг»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11899,
       "name": "Yuegui shoulder toy",
       "price": 1574803,
@@ -1099,14 +1099,14 @@
       "ru_name": "Бронежилет «Симпсон»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11901,
       "name": "Kenny shoulder toy",
       "price": 3937008,
       "ru_name": "Игрушка на плечо «Кенни»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11902,
       "name": "Stan shoulder toy",
       "price": 3937008,
@@ -1123,9 +1123,9 @@
       "backpack_lvl": 3,
       "bone": 0,
       "id": 11904,
-      "name": "Backpack Louis Vuitton 3",
+      "name": "Backpack Louis Vuitton 1",
       "price": 11811024,
-      "ru_name": "Рюкзак «Louis Vuitton» 3"
+      "ru_name": "Рюкзак «Louis Vuitton» 1"
     },
     {
       "bone": 0,
@@ -1171,7 +1171,7 @@
       "ru_name": "Шапка ушанка (белая)"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11911,
       "name": "Crow shoulder toy",
       "price": 787402,
@@ -1192,7 +1192,7 @@
       "ru_name": "Кошачьи ушки"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 11914,
       "name": "Brilliant",
       "price": 787402,
@@ -1353,7 +1353,7 @@
       "ru_name": "Кепка «Корона»"
     },
     {
-      "bone": 2,
+      "bone": 14,
       "id": 11937,
       "name": "Badge «Chief of police»",
       "price": 1574803,
@@ -1397,9 +1397,9 @@
     {
       "bone": 0,
       "id": 11943,
-      "name": "Police vest 2",
-      "price": 2362205,
-      "ru_name": "Полицейский жилет 2"
+      "name": "Police vest 3",
+      "price": 11811024,
+      "ru_name": "Полицейский жилет 3"
     },
     {
       "bone": 1,
@@ -1411,9 +1411,9 @@
     {
       "bone": 0,
       "id": 11945,
-      "name": "Military vest",
+      "name": "Military vest 2",
       "price": 11811024,
-      "ru_name": "Военный жилет"
+      "ru_name": "Военный жилет 2"
     },
     {
       "bone": 1,
@@ -1439,9 +1439,9 @@
     {
       "bone": 0,
       "id": 11949,
-      "name": "Police vest 3",
-      "price": 11811024,
-      "ru_name": "Полицейский жилет 3"
+      "name": "Police vest 2",
+      "price": 2362205,
+      "ru_name": "Полицейский жилет 2"
     },
     {
       "bone": 1,
@@ -1467,9 +1467,9 @@
     {
       "bone": 0,
       "id": 11953,
-      "name": "Military vest 2",
+      "name": "Military vest",
       "price": 11811024,
-      "ru_name": "Военный жилет 2"
+      "ru_name": "Военный жилет"
     },
     {
       "bone": 0,
@@ -1495,7 +1495,7 @@
       "ru_name": "Армейский рюкзак"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11957,
       "name": "Snowman",
       "price": 1000000,
@@ -1509,21 +1509,21 @@
       "ru_name": "Новогодний леденец"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11959,
       "name": "New Years Olaf",
       "price": 2000000,
       "ru_name": "Игрушка на плечо Olaf"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11960,
       "name": "New Years Santa",
       "price": 2000000,
       "ru_name": "Игрушка на плечо «Санта»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11961,
       "name": "New Years Rocket",
       "price": 300000,
@@ -1558,14 +1558,14 @@
       "ru_name": "Зимняя шапка «Louis Vuitton»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11966,
       "name": "New Year Gnome",
       "price": 2000000,
       "ru_name": "Игрушка на плечо «Новогодний гном»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11967,
       "name": "The New Years Elf",
       "price": 2800000,
@@ -1686,7 +1686,7 @@
       "ru_name": "Рюкзак с катанами"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 11984,
       "name": "Shoulder toy «Assassin»",
       "price": 7874016,
@@ -1751,9 +1751,9 @@
     {
       "bone": 1,
       "id": 11993,
-      "name": "Xiao Mask",
+      "name": "Mask Demon",
       "price": 2362205,
-      "ru_name": "Маска Xiao"
+      "ru_name": "Маска демона"
     },
     {
       "bone": 5,
@@ -1896,7 +1896,7 @@
       "ru_name": "Шапка «Sombrero»"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12014,
       "name": "Shoulder toy «Military»",
       "price": 3937008,
@@ -1959,7 +1959,7 @@
       "ru_name": "Кепка Джотаро"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12023,
       "name": "Paimon Shoulder Toy",
       "price": 3937008,
@@ -2124,7 +2124,7 @@
       "id": 12046,
       "name": "Oxygen Balloon",
       "price": 2362205,
-      "ru_name": "Кислородный Балон"
+      "ru_name": "Кислородный баллон"
     },
     {
       "bone": 8,
@@ -2249,14 +2249,14 @@
       "ru_name": "Кожаный противогаз"
     },
     {
-      "bone": 0,
+      "bone": 2,
       "id": 12064,
       "name": "Iron Armor L",
       "price": 3937008,
       "ru_name": "Железный доспех L"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12065,
       "name": "Iron Armor R",
       "price": 3937008,
@@ -2335,14 +2335,14 @@
       "ru_name": "Рюкзак с битой"
     },
     {
-      "bone": 0,
+      "bone": 2,
       "id": 12076,
       "name": "Fur Cape L",
       "price": 2362205,
       "ru_name": "Шерстяная накидка на плечо L"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12077,
       "name": "Fur Cape R",
       "price": 2362205,
@@ -2534,7 +2534,7 @@
       "ru_name": "Розовый респиратор"
     },
     {
-      "bone": 2,
+      "bone": 3,
       "id": 12104,
       "name": "Sponge Bob Shoulder Toy",
       "price": 1574803,
@@ -2597,7 +2597,7 @@
       "ru_name": "Розовая маска"
     },
     {
-      "bone": 2,
+      "bone": 3,
       "id": 12113,
       "name": "A Hedgehog Shoulder Toy",
       "price": 787402,
@@ -2706,7 +2706,7 @@
       "id": 12128,
       "name": "A can of fish",
       "price": 787402,
-      "ru_name": "Балон с рыбой"
+      "ru_name": "Баллон с рыбой"
     },
     {
       "bone": 5,
@@ -2723,7 +2723,7 @@
       "ru_name": "Рыбная корзина"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12131,
       "name": "Penguin Shoulder Toy",
       "price": 787402,
@@ -2786,7 +2786,7 @@
       "ru_name": "Заячья шапка"
     },
     {
-      "bone": 13,
+      "bone": 5,
       "id": 12140,
       "name": "Scythes of Sorrow R",
       "price": 23622047,
@@ -3154,63 +3154,63 @@
       "ru_name": "Факел из кованого золотого змея"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12192,
       "name": "Mandate-spirit R",
       "price": 3937008,
       "ru_name": "Мандат-дух R"
     },
     {
-      "bone": 0,
+      "bone": 2,
       "id": 12193,
       "name": "Mandate-spirit L",
       "price": 3937008,
       "ru_name": "Мандат-дух L"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12194,
       "name": "Labubu shoulder toy Beige",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Бежевый"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12195,
       "name": "Labubu shoulder toy Blue",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Синий"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12196,
       "name": "Labubu shoulder toy Brown",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Коричневый"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12197,
       "name": "Labubu shoulder toy Gray",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Серый"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12198,
       "name": "Labubu shoulder toy Green",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Зеленый"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12199,
       "name": "Labubu shoulder toy Pink",
       "price": 7874016,
       "ru_name": "Игрушка на плечо Лабубу Розовый"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12200,
       "name": "Labubu shoulder toy White",
       "price": 7874016,
@@ -3238,49 +3238,49 @@
       "ru_name": "Маска демона-обманщика"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12204,
       "name": "Turquoise Octopus Shoulde",
       "price": 787402,
       "ru_name": "Игрушка на плечо Бирюзовый Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12205,
       "name": "Green Octopus Shoulder To",
       "price": 787402,
       "ru_name": "Игрушка на плечо Зеленый Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12206,
       "name": "Orange Octopus Shoulder T",
       "price": 787402,
       "ru_name": "Игрушка на плечо Оранжевый Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12207,
       "name": "Pink Octopus Shoulder Toy",
       "price": 787402,
       "ru_name": "Игрушка на плечо Розовый Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12208,
       "name": "Shoulder Toy Red Octopus",
       "price": 787402,
       "ru_name": "Игрушка на плечо Красный Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12209,
       "name": "Purple Octopus Shoulder T",
       "price": 787402,
       "ru_name": "Игрушка на плечо Фиолетовый Осьминог"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12210,
       "name": "Yellow Octopus Shoulder T",
       "price": 787402,
@@ -3547,7 +3547,7 @@
       "ru_name": "Осколок Аззинота"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12248,
       "name": "A shoulder toy Satoru Goj",
       "price": 2362205,
@@ -3561,7 +3561,7 @@
       "ru_name": "Парик Наруто Аида"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12250,
       "name": "Kubon Shoulder Toy",
       "price": 2362205,
@@ -3575,49 +3575,49 @@
       "ru_name": "Меч Фурины"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12252,
       "name": "A Gengar Shoulder Toy",
       "price": 787402,
       "ru_name": "Игрушка на плечо Генгар"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12253,
       "name": "A Bidoof Shoulder Toy",
-      "price": 0,
+      "price": 2362205,
       "ru_name": "Игрушка на плечо Бидуф"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12254,
       "name": "A Pikachu Shoulder toy",
       "price": 2362205,
       "ru_name": "Игрушка на плечо Пикачу"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12255,
       "name": "A Saitama Shoulder toy",
       "price": 2362205,
       "ru_name": "Игрушка на плечо Сайтама"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12256,
       "name": "A Batman Shoulder toy",
       "price": 2362205,
       "ru_name": "Игрушка на плечо Бэтмэн"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12257,
       "name": "A Joker Shoulder toy",
       "price": 2362205,
       "ru_name": "Игрушка на плечо Джокер"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12258,
       "name": "A Naruto Shoulder toy",
       "price": 2362205,
@@ -3649,14 +3649,14 @@
       "bone": 1,
       "id": 12262,
       "name": "Cap Trick Treat",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Кепка Вкусное угощение"
     },
     {
       "bone": 1,
       "id": 12263,
       "name": "Halloween Outfit Cap",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Кепка Хеллоуинский наряд"
     },
     {
@@ -3664,14 +3664,14 @@
       "bone": 0,
       "id": 12264,
       "name": "Backpack Pumpkin",
-      "price": 0,
+      "price": 2362205,
       "ru_name": "Рюкзак из тыквы"
     },
     {
       "bone": 1,
       "id": 12265,
       "name": "Pumpkin Mask",
-      "price": 0,
+      "price": 1574803,
       "ru_name": "Маска тыквы"
     },
     {
@@ -3720,7 +3720,7 @@
       "bone": 1,
       "id": 12272,
       "name": "Black hat with skulls",
-      "price": 0,
+      "price": 1574803,
       "ru_name": "Черная шляпа с черепами"
     },
     {
@@ -3731,38 +3731,38 @@
       "ru_name": "Маска Франкенштейна"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12274,
       "name": "A toy on shoulder of a Sk",
-      "price": 0,
+      "price": 394000,
       "ru_name": "Игрушка на плечо Черепа"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12275,
       "name": "Pumpkin Shoulder Toy",
-      "price": 0,
+      "price": 1574803,
       "ru_name": "Игрушка на плечо Тыква"
     },
     {
       "bone": 1,
       "id": 12276,
       "name": "Red Halloween Hat",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Красная хэллоуинская шляпа"
     },
     {
       "bone": 1,
       "id": 12277,
       "name": "Dark Halloween Hat",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Темная  хэллоуинская шляпа"
     },
     {
       "bone": 1,
       "id": 12278,
       "name": "The Witch Hat",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Шляпа ведьмы"
     },
     {
@@ -3770,14 +3770,14 @@
       "bone": 0,
       "id": 12279,
       "name": "The Demon Yellow Backpack",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Желтый рюкзак демона"
     },
     {
       "bone": 1,
       "id": 12280,
       "name": "Carnival Hat",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Карнавальная шляпа"
     },
     {
@@ -3809,7 +3809,7 @@
       "ru_name": "Черная шапка краски"
     },
     {
-      "bone": 0,
+      "bone": 3,
       "id": 12285,
       "name": "Samurai Cat Shoulder Toy",
       "price": 3937008,
@@ -3910,7 +3910,7 @@
       "bone": 1,
       "id": 12299,
       "name": "The mask of the evil pump",
-      "price": 0,
+      "price": 3937008,
       "ru_name": "Маска злой тыквы"
     },
     {
@@ -4009,7 +4009,7 @@
       "bone": 5,
       "id": 12313,
       "name": "Carnival Sword",
-      "price": 0,
+      "price": 787402,
       "ru_name": "Карнавальный меч"
     },
     {
@@ -4029,9 +4029,9 @@
     {
       "bone": 0,
       "id": 12316,
-      "name": "Wing Cupid",
+      "name": "Wings of Chaos",
       "price": 3937008,
-      "ru_name": "Крылья Купидона"
+      "ru_name": "Крылья хаоса"
     },
     {
       "bone": 0,
@@ -4048,28 +4048,28 @@
       "ru_name": "Механические крылья"
     },
     {
-      "bone": 0,
+      "bone": 16,
       "id": 12319,
       "name": "Chain Lock",
       "price": 2362205,
       "ru_name": "Цепь с замком на шею"
     },
     {
-      "bone": 0,
+      "bone": 16,
       "id": 12320,
       "name": "Cat chain",
       "price": 3937008,
       "ru_name": "Цепь с котенком на шею"
     },
     {
-      "bone": 0,
+      "bone": 16,
       "id": 12321,
       "name": "The Golden Chain",
       "price": 3937008,
       "ru_name": "Золотая цепочка"
     },
     {
-      "bone": 0,
+      "bone": 16,
       "id": 12322,
       "name": "A chain with a cross",
       "price": 1182000,
@@ -4499,7 +4499,7 @@
       "ru_name": "Воровской астральный клинок"
     },
     {
-      "bone": 5,
+      "bone": 0,
       "id": 12384,
       "name": "Collapsing Phaseblades R",
       "price": 7874016,
@@ -4584,7 +4584,7 @@
       "ru_name": "Шлем войны котик"
     },
     {
-      "bone": 5,
+      "bone": 0,
       "id": 12396,
       "name": "Ancient Exile Sword R",
       "price": 7874016,
@@ -4620,7 +4620,7 @@
       "ru_name": "Рюкзак мишка"
     },
     {
-      "bone": 4,
+      "bone": 0,
       "id": 12401,
       "name": "Collapsing Phaseblades L",
       "price": 7874016,
@@ -4725,539 +4725,545 @@
       "ru_name": "Рюкзак кот счастья"
     },
     {
-      "bone": 4,
+      "bone": 0,
       "id": 12415,
       "name": "Ancient Exile Sword L",
       "price": 7874016,
       "ru_name": "Меч древнего изгнанника L"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12416,
       "name": "School backpack",
       "price": 1574803,
       "ru_name": "Школьный рюкзак"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12417,
       "name": "Mask of the Tribe",
       "price": 1574803,
       "ru_name": "Маска племени"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12418,
       "name": "The sheep hat",
       "price": 1574803,
       "ru_name": "Шапка овечка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12419,
       "name": "Biker Bandana",
       "price": 1574803,
       "ru_name": "Бандана байкера"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 12420,
       "name": "Chain the heart",
       "price": 787402,
       "ru_name": "Цепь на шею сердце"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12421,
       "name": "USA Helmet",
       "price": 2362205,
       "ru_name": "Шлем США"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12422,
       "name": "Panama Nike",
       "price": 787402,
       "ru_name": "Панама найк"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 12423,
       "name": "Choker Heart",
       "price": 1574803,
       "ru_name": "Чокер с сердцами"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12424,
       "name": "Garrison Cap",
       "price": 787402,
       "ru_name": "Военная Пилотка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12425,
       "name": "Helmet Zombie",
       "price": 3937008,
       "ru_name": "Маска мульти зомби"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12426,
       "name": "Power helmet",
       "price": 2362205,
       "ru_name": "Силовой шлем"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12427,
       "name": "The hat is blessed",
       "price": 2362205,
       "ru_name": "Шапка благословенная"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12428,
       "name": "Black cat Backpack",
       "price": 3937008,
       "ru_name": "Рюкзак черная кошка"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 12429,
       "name": "Leather Choker",
       "price": 1574803,
-      "ru_name": "Кожанный чокер"
+      "ru_name": "Кожаный чокер"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 12430,
       "name": "Heart Choker",
       "price": 2362205,
       "ru_name": "Чокер сердце"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12431,
       "name": "Black Hijab",
       "price": 787402,
       "ru_name": "Черный хиджаб"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12432,
       "name": "Mickey Mouse Mask",
       "price": 1574803,
       "ru_name": "Маска микки мауса"
     },
     {
-      "bone": 8,
+      "bone": 7,
       "id": 12433,
       "name": "Axe Astral Gladiator R",
       "price": 7874016,
       "ru_name": "Топор астрального гладиатора R"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12434,
       "name": "Punk Mask",
       "price": 2362205,
       "ru_name": "Маска панка"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12435,
       "name": "Radiation of Hyrukon R",
       "price": 7874016,
       "ru_name": "Далекое излучение Гирукона R"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12436,
       "name": "Biker helmet cat",
       "price": 2362205,
       "ru_name": "Байкерский шлем кот"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12437,
       "name": "Taeshalach",
       "price": 7874016,
       "ru_name": "Тайшалак"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12438,
       "name": "Black kufiya Sugar",
       "price": 1574803,
       "ru_name": "Черная куфия Сахара"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12439,
       "name": "White kufiya Sugar",
       "price": 1574803,
       "ru_name": "Белый куфия Сахара"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12440,
       "name": "Minnie Mouse Mask",
       "price": 1574803,
       "ru_name": "Маска Минни Маус"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12441,
       "name": "Voror",
       "price": 7874016,
       "ru_name": "Ворор"
     },
     {
-      "bone": 2,
+      "bone": 0,
       "id": 12442,
       "name": "Black Cashmere",
       "price": 3937008,
       "ru_name": "Черная Каса"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12443,
       "name": "Captain cap",
       "price": 787402,
       "ru_name": "Капитанская фуражка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12444,
       "name": "Helmet of War",
       "price": 1574803,
       "ru_name": "Шлем войны"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12445,
       "name": "Black handkerchief",
       "price": 787402,
       "ru_name": "Черный платок"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12446,
       "name": "Parisian hat",
       "price": 1574803,
       "ru_name": "Шапка парижская с черепом"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12447,
       "name": "Catwoman Mask",
       "price": 2362205,
       "ru_name": "Маска женщины кошки"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12448,
       "name": "Cat Motorcycle Helmet",
       "price": 2362205,
       "ru_name": "Розовый мотошлем кошки"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12449,
       "name": "Hat with a wreath",
       "price": 2362205,
       "ru_name": "Шапка с венком"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12450,
       "name": "mask is an illusion",
       "price": 787402,
       "ru_name": "Маска иллюзия"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 12451,
       "name": "Magic Wings",
       "price": 7874016,
       "ru_name": "Магические крылья"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12452,
       "name": "Devil Crown",
       "price": 1574803,
       "ru_name": "Дьявольская корона"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 12453,
       "name": "The Devils Armor R",
       "price": 2362205,
       "ru_name": "Дьявольский доспех R"
     },
     {
-      "bone": 1,
+      "bone": 2,
       "id": 12454,
       "name": "The Devils Armor L",
       "price": 2362205,
       "ru_name": "Дьявольский доспех L"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12455,
       "name": "Piggy Mask",
       "price": 1574803,
       "ru_name": "Маска свинки"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12456,
       "name": "Backpack mood",
       "price": 2362205,
       "ru_name": "Рюкзак настроение"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12457,
       "name": "A cap with horns",
       "price": 2362205,
       "ru_name": "Фуражка с рогами"
     },
     {
-      "bone": 5,
+      "bone": 4,
       "id": 12458,
       "name": "Unbound Training Claws L",
       "price": 3937008,
       "ru_name": "Тренировочные когти L"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12459,
       "name": "Dantes backpack",
       "price": 3937008,
       "ru_name": "Рюкзак дантес"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12460,
       "name": "Freddy Krueger Mask",
       "price": 3937008,
       "ru_name": "Маска Фредди Крюгер"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 12461,
       "name": "Unbound Training Claws R",
       "price": 3937008,
       "ru_name": "Тренировочные когти R"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12462,
       "name": "Harness",
       "price": 2362205,
       "ru_name": "Маска Упряжь"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12463,
       "name": "TacticHelmet",
       "price": 2362205,
       "ru_name": "Тактический шлем робот"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12464,
       "name": "Vampire Head",
       "price": 1574803,
       "ru_name": "Маска вампира"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12465,
       "name": "Backpack Raccoon",
       "price": 3937008,
       "ru_name": "Рюкзак с енотом"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12466,
       "name": "Mumia Backpack",
       "price": 3937008,
       "ru_name": "Рюкзак мумия"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12467,
       "name": "Cyber Fox",
       "price": 2362205,
       "ru_name": "Кибер лиса"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12468,
       "name": "Cyber Kunai",
       "price": 2362205,
       "ru_name": "Кибер кунаи"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12469,
       "name": "Hat Winter",
       "price": 1574803,
       "ru_name": "Розовая зимняя шапка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12470,
       "name": "Wrapped Horns",
       "price": 787402,
       "ru_name": "Замотанные Рога"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12471,
       "name": "Head Generator",
       "price": 787402,
       "ru_name": "Головной генератор"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12472,
       "name": "Cap Too Old To Care",
       "price": 787402,
       "ru_name": "Кепка олда"
     },
     {
-      "bone": 7,
+      "bone": 6,
       "id": 12473,
       "name": "Axe Astral Gladiator L",
       "price": 7874016,
       "ru_name": "Топор астрального гладиатора L"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12474,
       "name": "Radiation of Hyrukon L",
       "price": 7874016,
       "ru_name": "Далекое излучение Гирукона L"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12475,
       "name": "Hellforged Shroud",
       "price": 7874016,
       "ru_name": "Плащ Выкованный из ада"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12476,
       "name": "Suramar Arcanist's Mantle L",
       "price": 2362205,
       "ru_name": "Мантия чародея Сурамара L"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12477,
       "name": "Hat Panda",
       "price": 394000,
       "ru_name": "Шапка панда"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12478,
       "name": "Cap Children",
       "price": 787402,
       "ru_name": "Детская кепка"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12479,
       "name": "Suramar Arcanist's Mantle R",
       "price": 2362205,
       "ru_name": "Мантия чародея Сурамара R"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12480,
       "name": "Zombie Monkey Head",
       "price": 2362205,
       "ru_name": "Маска обезьяны зомби"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12481,
       "name": "Molten Inferno Helm",
       "price": 7874016,
       "ru_name": "Шлем расплавленного Ада"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12482,
       "name": "Jewel of the Firelord",
       "price": 3937008,
       "ru_name": "Драгоценность Повелителя огня"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12483,
       "name": "White Glasses",
       "price": 394000,
       "ru_name": "Белые очки"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12484,
       "name": "Glasses Grey Flame",
       "price": 394000,
       "ru_name": "Очки с серым пламенем"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12485,
       "name": "Crown Majesty",
       "price": 1574803,
       "ru_name": "Королевское величество"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12486,
       "name": "Ushanka Hare",
       "price": 1574803,
       "ru_name": "Ушанка заяц"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12487,
       "name": "Monashka Headdress",
       "price": 394000,
       "ru_name": "Головной убор монашки"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12488,
       "name": "Cap Thorn",
       "price": 2362205,
       "ru_name": "Кепка с колючкой"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12489,
       "name": "Mask Die-Hardman",
       "price": 1574803,
       "ru_name": "Маска Дайхардмэна"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12490,
       "name": "Protective Helmet",
       "price": 1574803,
       "ru_name": "Защитный шлем"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12491,
       "name": "Cap Mask Horns",
       "price": 3937008,
@@ -5271,602 +5277,613 @@
       "ru_name": "Проникающая душа"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12493,
       "name": "Backpack Dantes Inferno Room",
       "price": 3937008,
       "ru_name": "Рюкзак Дантеса Inferno Room"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12494,
       "name": "Guitar Backpack",
       "price": 1574803,
       "ru_name": "Рюкзак для гитары"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12495,
       "name": "Guitar Backpack White",
       "price": 1574803,
-      "ru_name": "Рюкзак для гитеры белый"
+      "ru_name": "Рюкзак для гитары белый"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 12496,
       "name": "Backpack Pizza",
       "price": 2362205,
       "ru_name": "Рюкзак пицца"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 12497,
       "name": "Louis Vuitton Сlutch",
       "price": 7874016,
       "ru_name": "Сумка Луи Витон"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12498,
       "name": "Hat Headsphones",
       "price": 1574803,
       "ru_name": "Шапка с наушниками"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 12499,
       "name": "Hat Skull",
       "price": 3937008,
       "ru_name": "Шляпа с черепом"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14000,
       "name": "Mini Louis Vuitton Сlutch",
       "price": 2362205,
       "ru_name": "Мини сумка Луи Витон"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14001,
       "name": "Hat Ears Glasses",
       "price": 2362205,
       "ru_name": "Шапка с ушами с очками"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14002,
       "name": "Hat Cowboy White",
       "price": 1574803,
       "ru_name": "Ковбойская белая шляпа"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14003,
       "name": "Clutch LV White",
       "price": 3937008,
       "ru_name": "Белая сумка Луи Витон"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14004,
       "name": "Clutch Abstand",
       "price": 3937008,
       "ru_name": "Сумка Abstand"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 14005,
       "name": "Backpack Heart Pink",
       "price": 1574803,
       "ru_name": "Розовый рюкзак сердце"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14006,
       "name": "Hat Crystal",
       "price": 2362205,
       "ru_name": "Шляпа кристаллы"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 14007,
       "name": "Backpack Premium Sound",
       "price": 787402,
       "ru_name": "Рюкзак Премиум-класса"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 14008,
       "name": "Backpack DJ",
       "price": 787402,
       "ru_name": "Рюкзак DJ"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 14009,
       "name": "Backpack Breda Tech",
       "price": 3937008,
       "ru_name": "Рюкзак Breda Tech"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14010,
       "name": "Helmet Firefighter",
       "price": 394000,
       "ru_name": "Шлем пожарного"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14011,
       "name": "Hat with a pink girl",
       "price": 2362205,
       "ru_name": "Шапка с розовой девочкой"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14012,
       "name": "Creature Clutch",
       "price": 3937008,
       "ru_name": "Сумка котик"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14013,
       "name": "Donate Police",
       "price": 394000,
       "ru_name": "Игрушка на плечо пончик"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14014,
       "name": "Bad Cop Lego",
       "price": 394000,
       "ru_name": "Игрушка на плечо Лего коп"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14015,
       "name": "Helmet Goust",
       "price": 3937008,
       "ru_name": "Шлем гоуст"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14016,
       "name": "Helmet NYPD",
       "price": 1574803,
       "ru_name": "Шлем NYPD"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14017,
       "name": "Helmet Striker",
       "price": 1574803,
       "ru_name": "Шлем страйкер"
     },
     {
-      "bone": 1,
+      "bone": 14,
       "id": 14018,
       "name": "Detective Police",
       "price": 787402,
       "ru_name": "Полицейский детективный значок"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14019,
       "name": "Cyber Cat Helmet Ark",
       "price": 3937008,
       "ru_name": "Кибер шлем кот"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14020,
       "name": "Cyber Cat Helmet Black",
       "price": 3937008,
       "ru_name": "Черный кибер шлем кот"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14021,
       "name": "Shield Echelon",
       "price": 7874016,
       "ru_name": "Щит Echelon"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14022,
       "name": "Vest Armia Police",
       "price": 7874016,
       "ru_name": "Бронежилет армии"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14023,
       "name": "Military Helmet",
       "price": 1574803,
       "ru_name": "Военный шлем"
     },
     {
-      "bone": 1,
+      "bone": 14,
       "id": 14024,
       "name": "Znak USA",
       "price": 787402,
       "ru_name": "Значок США"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14025,
       "name": "Vest M",
       "price": 3937008,
       "ru_name": "Бронежилет M"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 1,
+      "bone": 0,
       "id": 14026,
       "name": "Backpack Medic Military",
       "price": 3937008,
       "ru_name": "Рюкзак военного медика"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14027,
       "name": "Vest FBI CS",
       "price": 7874016,
       "ru_name": "Бронежилет FBI CS"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14028,
       "name": "Helmet Krosbi",
       "price": 3937008,
       "ru_name": "Шлем Кросби"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14029,
       "name": "Vest Krosbi",
       "price": 7874016,
       "ru_name": "Бронежилет Кросби"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14030,
       "name": "Vest Assault",
       "price": 7874016,
       "ru_name": "Бронежилет Assault"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14031,
       "name": "Shield Fonar",
       "price": 7874016,
       "ru_name": "Щит с фонариком"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14032,
       "name": "Helmet Irokez",
       "price": 2362205,
       "ru_name": "Шлем с ирокезом"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14033,
       "name": "Helmet Irokez Black",
       "price": 2362205,
       "ru_name": "Черный шлем с ирокезом"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14034,
       "name": "Vest Ops",
       "price": 7874016,
       "ru_name": "Бронежилет Ops"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14035,
       "name": "Skeyt",
       "price": 1574803,
       "ru_name": "Скейтборд"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14036,
       "name": "Cap Sharp",
       "price": 1574803,
       "ru_name": "Кепка пошарпаная"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14037,
       "name": "Vest Toxic",
       "price": 7874016,
       "ru_name": "Бронежилет токсик"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14038,
       "name": "Helmet Army Irokez",
       "price": 2362205,
       "ru_name": "Армейский шлем с ирокезом"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 14039,
       "name": "Gold Cep",
       "price": 2362205,
       "ru_name": "Золотая цепь"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14040,
       "name": "Kanao",
       "price": 2362205,
       "ru_name": "Игрушка на плечо Канао"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14041,
       "name": "Flying Bacpack",
       "price": 7874016,
       "ru_name": "Летающий портфель"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14042,
       "name": "Sumka Shanel White",
       "price": 3937008,
       "ru_name": "Белая сумка шанель"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14043,
       "name": "Helmet Recon",
       "price": 2362205,
       "ru_name": "Шлем Recon"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14044,
       "name": "Mask Jester",
       "price": 394000,
       "ru_name": "Маск Джестер"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14045,
       "name": "Vietnam Soldat",
       "price": 394000,
       "ru_name": "Игрушка Вьетнамский солдат"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14046,
       "name": "Vest Pakistan",
       "price": 2362205,
       "ru_name": "Бронежилет Пакистан"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14047,
       "name": "Mask Combat",
       "price": 1574803,
       "ru_name": "Маска Combat"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14048,
       "name": "Mask Comba tRed",
       "price": 1574803,
       "ru_name": "Красная маска Combat"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14049,
       "name": "Hat Franc",
       "price": 394000,
       "ru_name": "Французская шапка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14050,
       "name": "Hat Ushanka Army",
       "price": 1574803,
       "ru_name": "Армейская шапка ушанка"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14051,
       "name": "Igr Prizrack",
       "price": 1574803,
       "ru_name": "Игрушка призрак"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14052,
       "name": "Helmet Glasses",
       "price": 2362205,
       "ru_name": "Шлем с очками"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14053,
       "name": "Pride Dragon Raduga",
       "price": 787402,
       "ru_name": "Игрушка Радужный дракончик"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14054,
       "name": "Pride Dragon",
       "price": 787402,
       "ru_name": "Игрушка Дракончик"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 14055,
       "name": "Choker Lapka",
       "price": 2362205,
       "ru_name": "Чокер с лапкой"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14056,
       "name": "Sushi",
       "price": 394000,
       "ru_name": "Игрушка на плечо Суши"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 2,
+      "bone": 0,
       "id": 14057,
       "name": "Backpack Black Katana",
       "price": 7874016,
       "ru_name": "Черный рюкзак с катаной"
     },
     {
-      "bone": 1,
+      "backpack_lvl": 2,
+      "bone": 0,
       "id": 14058,
       "name": "Backpack White Katana",
       "price": 7874016,
       "ru_name": "Белый рюкзак с катаной"
     },
     {
-      "bone": 1,
+      "bone": 3,
       "id": 14059,
       "name": "Hello Kitty Sigara",
       "price": 7874016,
       "ru_name": "Игрушка Хеллоу Кити с сигарой"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14060,
       "name": "Hat Mexa Cat",
       "price": 2362205,
       "ru_name": "Меха шапка кошки"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14061,
       "name": "Hat Sultan",
       "price": 3937008,
       "ru_name": "Шапка Султана"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14062,
       "name": "Feast of Abscession",
       "price": 7874016,
       "ru_name": "Праздник абсцесса"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14063,
       "name": "Span of Sorrow",
       "price": 11811024,
       "ru_name": "Промежуток печали"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14064,
       "name": "Proselyte of the Sakura",
       "price": 11811024,
       "ru_name": "Новообращенный Сакура"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14065,
       "name": "Dark Artistry Cape",
       "price": 7874016,
       "ru_name": "Художественная накидка"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14066,
       "name": "Codicil of the Veiled Ones",
       "price": 7874016,
       "ru_name": "Дополнение эвакуированных"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14067,
       "name": "Turstarkuri Pilgrim R",
       "price": 11811024,
       "ru_name": "Паломник R"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14068,
       "name": "Sumka Luna",
       "price": 3937008,
       "ru_name": "Сумка Луна"
     },
     {
-      "bone": 6,
+      "bone": 5,
       "id": 14069,
       "name": "Sumka Chelsea",
       "price": 3937008,
       "ru_name": "Сумка Челси"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14070,
       "name": "Big Holster",
       "price": 3937008,
       "ru_name": "Большая кобура"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14071,
       "name": "Night Vision Goggles",
       "price": 394000,
       "ru_name": "Очки ночного видения"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14072,
       "name": "Krutilka",
       "price": 7874016,
       "ru_name": "Крутилка на спину"
     },
     {
-      "bone": 1,
+      "bone": 16,
       "id": 14073,
       "name": "Cep Podveska",
       "price": 2362205,
       "ru_name": "Цепь с подвеской"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14074,
       "name": "Cap Festival",
       "price": 394000,
       "ru_name": "Кепка для фестиваля"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14075,
       "name": "Panama Levi",
       "price": 394000,
       "ru_name": "Панама Levi"
     },
     {
-      "bone": 2,
+      "bone": 1,
       "id": 14076,
       "name": "Panama Cherep",
       "price": 787402,
       "ru_name": "Панама череп"
     },
     {
-      "bone": 1,
+      "bone": 0,
       "id": 14077,
       "name": "Vest Black",
       "price": 1574803,
       "ru_name": "Черный бронежилет"
     },
     {
-      "bone": 5,
+      "bone": 4,
       "id": 14078,
       "name": "Turstarkuri Pilgrim L",
       "price": 11811024,
@@ -6038,7 +6055,7 @@
       "id": 14102,
       "name": "Cobura Monster L",
       "price": 2362205,
-      "ru_name": "Кобура Монстур L"
+      "ru_name": "Кобура Монстер L"
     },
     {
       "bone": 7,
@@ -6069,6 +6086,7 @@
       "ru_name": "Медицинская шапка"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14107,
       "name": "Backpack Street",
@@ -6111,6 +6129,7 @@
       "ru_name": "Тактический шлем"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14113,
       "name": "Backpack Elite",
@@ -6125,6 +6144,7 @@
       "ru_name": "Черный шлем SWAT"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14115,
       "name": "Backpack Road Kings",
@@ -6132,6 +6152,7 @@
       "ru_name": "Рюкзак дорожных королей"
     },
     {
+      "backpack_lvl": 2,
       "bone": 0,
       "id": 14116,
       "name": "Backpack Money",
@@ -6160,6 +6181,7 @@
       "ru_name": "Шлем с маской"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14120,
       "name": "Red Backpack Medick",
@@ -6216,6 +6238,7 @@
       "ru_name": "Кибер-череп"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14128,
       "name": "Backpack Futuristick",
@@ -6258,6 +6281,7 @@
       "ru_name": "Алмазный доспех R"
     },
     {
+      "backpack_lvl": 1,
       "bone": 0,
       "id": 14134,
       "name": "Wings Futuristic",
@@ -6270,6 +6294,225 @@
       "name": "Sword Ornate R",
       "price": 7874016,
       "ru_name": "Украшенный меч R"
+    },
+    {
+      "bone": 1,
+      "id": 14136,
+      "name": "Pink Balaclava",
+      "price": 0,
+      "ru_name": "Розовая балаклава"
+    },
+    {
+      "bone": 0,
+      "id": 14137,
+      "name": "Thai armor L",
+      "price": 0,
+      "ru_name": "Тайский доспех L"
+    },
+    {
+      "bone": 0,
+      "id": 14138,
+      "name": "Thai armor R",
+      "price": 0,
+      "ru_name": "Тайский доспех R"
+    },
+    {
+      "bone": 5,
+      "id": 14139,
+      "name": "Japanese Bag",
+      "price": 0,
+      "ru_name": "Японская сумка"
+    },
+    {
+      "bone": 0,
+      "id": 14140,
+      "name": "White Vest Mexa",
+      "price": 0,
+      "ru_name": "Белый бронежилет меха"
+    },
+    {
+      "bone": 1,
+      "id": 14141,
+      "name": "Skull Hood Capushon",
+      "price": 0,
+      "ru_name": "Черный череп с капюшоном"
+    },
+    {
+      "bone": 0,
+      "id": 14142,
+      "name": "Gold Vest",
+      "price": 0,
+      "ru_name": "Золотой бронежилет"
+    },
+    {
+      "bone": 0,
+      "id": 14143,
+      "name": "Iron armor L",
+      "price": 0,
+      "ru_name": "Металлический доспех L"
+    },
+    {
+      "bone": 0,
+      "id": 14144,
+      "name": "Golden Immortal Pantheon",
+      "price": 0,
+      "ru_name": "Золотой Пантеон"
+    },
+    {
+      "bone": 0,
+      "id": 14145,
+      "name": "Iron armor R",
+      "price": 0,
+      "ru_name": "Металлический доспех R"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14146,
+      "name": "Bacpack Porche",
+      "price": 0,
+      "ru_name": "Рюкзак Порш"
+    },
+    {
+      "bone": 5,
+      "id": 14147,
+      "name": "Bane Deathstalkers Shield",
+      "price": 0,
+      "ru_name": "Щит Истребителей Скверны"
+    },
+    {
+      "bone": 1,
+      "id": 14148,
+      "name": "Hare of the Cog",
+      "price": 7874016,
+      "ru_name": "Заяц из Кога"
+    },
+    {
+      "bone": 1,
+      "id": 14149,
+      "name": "Mecha Nyx",
+      "price": 7874016,
+      "ru_name": "Меха Никс"
+    },
+    {
+      "bone": 0,
+      "id": 14150,
+      "name": "Soul Shredder",
+      "price": 11811024,
+      "ru_name": "Истребитель душ"
+    },
+    {
+      "bone": 0,
+      "id": 14151,
+      "name": "Ninja Hat",
+      "price": 2362205,
+      "ru_name": "Ниндзя шляпа"
+    },
+    {
+      "bone": 0,
+      "id": 14152,
+      "name": "CatSamurai",
+      "price": 3937008,
+      "ru_name": "Самурайская кошка"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14153,
+      "name": "Backpack Front Only",
+      "price": 3937008,
+      "ru_name": "Рюкзак фронт"
+    },
+    {
+      "bone": 1,
+      "id": 14154,
+      "name": "Skull Mask Black",
+      "price": 3937008,
+      "ru_name": "Черная скелетная маска"
+    },
+    {
+      "bone": 0,
+      "id": 14155,
+      "name": "Ardalan Arsonist",
+      "price": 7874016,
+      "ru_name": "Ардаланский поджигатель"
+    },
+    {
+      "bone": 1,
+      "id": 14156,
+      "name": "Mask Game",
+      "price": 1574803,
+      "ru_name": "Игровая маска"
+    },
+    {
+      "bone": 17,
+      "id": 14157,
+      "name": "Ye Olde Pipe",
+      "price": 1574803,
+      "ru_name": "Старинная трубка"
+    },
+    {
+      "bone": 1,
+      "id": 14158,
+      "name": "Tactical Helmet Fire",
+      "price": 3937008,
+      "ru_name": "Тактический шлем пламя"
+    },
+    {
+      "bone": 1,
+      "id": 14159,
+      "name": "Black Helmet Spiked",
+      "price": 3937008,
+      "ru_name": "Черный шлем на мотик"
+    },
+    {
+      "bone": 1,
+      "id": 14160,
+      "name": "Hat of Empiric Incendiary",
+      "price": 3937008,
+      "ru_name": "Шляпа поджигателя"
+    },
+    {
+      "bone": 5,
+      "id": 14161,
+      "name": "Designs of the Dragon R",
+      "price": 11811024,
+      "ru_name": "Замыслы Дракона R"
+    },
+    {
+      "bone": 1,
+      "id": 14162,
+      "name": "White Helmet Cyber",
+      "price": 2362205,
+      "ru_name": "Белый кибер шлем"
+    },
+    {
+      "bone": 2,
+      "id": 14166,
+      "name": "Ninjya armor L",
+      "price": 1574803,
+      "ru_name": "Доспех ниньзя L"
+    },
+    {
+      "bone": 3,
+      "id": 14167,
+      "name": "Ninjya armor R",
+      "price": 1574803,
+      "ru_name": "Доспех ниньзя R"
+    },
+    {
+      "bone": 0,
+      "id": 14168,
+      "name": "A vest paint",
+      "price": 7874016,
+      "ru_name": "Бронежилет краски"
+    },
+    {
+      "bone": 1,
+      "id": 14169,
+      "name": "Dreadlock Helmet",
+      "price": 6299212,
+      "ru_name": "Шлем Дредлок"
     },
     {
       "bone": 5,
@@ -6375,6 +6618,497 @@
       "name": "Whispers of the Damned Wings",
       "price": 11811024,
       "ru_name": "Шепот проклятых крыльев"
+    },
+    {
+      "backpack_lvl": 2,
+      "bone": 0,
+      "id": 14186,
+      "name": "Pink Backapck",
+      "price": 7874016,
+      "ru_name": "Розовый рюкзак сердце"
+    },
+    {
+      "bone": 1,
+      "id": 14187,
+      "name": "Balaclava Googgles",
+      "price": 2362205,
+      "ru_name": "Балаклава c очками"
+    },
+    {
+      "bone": 5,
+      "id": 14188,
+      "name": "Rot Iron R",
+      "price": 7874016,
+      "ru_name": "Ржавое железо R"
+    },
+    {
+      "bone": 1,
+      "id": 14189,
+      "name": "White cat mask",
+      "price": 3937008,
+      "ru_name": "Белая маска кошки"
+    },
+    {
+      "bone": 1,
+      "id": 14190,
+      "name": "Mask Frank",
+      "price": 2362205,
+      "ru_name": "Маска Фрэнк"
+    },
+    {
+      "bone": 1,
+      "id": 14191,
+      "name": "Mariposa Mori",
+      "price": 3937008,
+      "ru_name": "Шляпа Мори"
+    },
+    {
+      "bone": 1,
+      "id": 14192,
+      "name": "Black Gas Mask",
+      "price": 2362205,
+      "ru_name": "Черная маска с противогазом"
+    },
+    {
+      "bone": 1,
+      "id": 14193,
+      "name": "Casque Kitty",
+      "price": 787402,
+      "ru_name": "Наушники Китти"
+    },
+    {
+      "bone": 1,
+      "id": 14194,
+      "name": "Mask Chains",
+      "price": 2362205,
+      "ru_name": "Черная цепная маска"
+    },
+    {
+      "bone": 5,
+      "id": 14195,
+      "name": "Glaive of Oscilla",
+      "price": 7874016,
+      "ru_name": "Глефа Оциллы"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14196,
+      "name": "Backpack Prizrack",
+      "price": 3937008,
+      "ru_name": "Рюкзак призрак"
+    },
+    {
+      "backpack_lvl": 2,
+      "bone": 0,
+      "id": 14197,
+      "name": "Backpack Bicycle",
+      "price": 7874016,
+      "ru_name": "Рюкзак мрачный байкер"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14198,
+      "name": "Backpack Bear",
+      "price": 6299212,
+      "ru_name": "Рюкзак с мишкой"
+    },
+    {
+      "bone": 1,
+      "id": 14199,
+      "name": "Pink Beret",
+      "price": 787402,
+      "ru_name": "Розовый берет"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14200,
+      "name": "Backpack Grim Reaper",
+      "price": 3937008,
+      "ru_name": "Рюкзак мрачный жнец"
+    },
+    {
+      "bone": 1,
+      "id": 14201,
+      "name": "A gloomy cigar",
+      "price": 787402,
+      "ru_name": "Мрачная сигара"
+    },
+    {
+      "bone": 3,
+      "id": 14202,
+      "name": "Sloopy",
+      "price": 7874016,
+      "ru_name": "Игрушка на плечо Слупи"
+    },
+    {
+      "bone": 1,
+      "id": 14203,
+      "name": "Hat Boater",
+      "price": 787402,
+      "ru_name": "Шляпа канотье"
+    },
+    {
+      "bone": 16,
+      "id": 14204,
+      "name": "Gold Heart",
+      "price": 1574803,
+      "ru_name": "Чокер золотое сердце"
+    },
+    {
+      "bone": 5,
+      "id": 14205,
+      "name": "Bag Handcuffs",
+      "price": 1574803,
+      "ru_name": "Сумка с золотыми наручниками"
+    },
+    {
+      "bone": 1,
+      "id": 14206,
+      "name": "Silver Mask",
+      "price": 787402,
+      "ru_name": "Серебряная маска"
+    },
+    {
+      "bone": 5,
+      "id": 14207,
+      "name": "Chaos of Fulcrum",
+      "price": 11811024,
+      "ru_name": "Хаос Фулкрума"
+    },
+    {
+      "bone": 0,
+      "id": 14208,
+      "name": "Vest Monster",
+      "price": 11811024,
+      "ru_name": "Жилет Монстр"
+    },
+    {
+      "backpack_lvl": 2,
+      "bone": 0,
+      "id": 14209,
+      "name": "New Year Back",
+      "price": 7874016,
+      "ru_name": "Новогодний рюкзак"
+    },
+    {
+      "bone": 1,
+      "id": 14210,
+      "name": "Helmet Print",
+      "price": 6299212,
+      "ru_name": "Шлем с принтом"
+    },
+    {
+      "bone": 1,
+      "id": 14211,
+      "name": "Mask iridescent",
+      "price": 3937008,
+      "ru_name": "Маска радужная"
+    },
+    {
+      "bone": 1,
+      "id": 14212,
+      "name": "Mask Print Stream",
+      "price": 3937008,
+      "ru_name": "Маска Stream"
+    },
+    {
+      "bone": 1,
+      "id": 14213,
+      "name": "Glasses M",
+      "price": 394000,
+      "ru_name": "Очки M"
+    },
+    {
+      "bone": 1,
+      "id": 14214,
+      "name": "Glasses Black Moto",
+      "price": 394000,
+      "ru_name": "Очки Black Moto"
+    },
+    {
+      "bone": 1,
+      "id": 14215,
+      "name": "Glasses Black White Moto",
+      "price": 394000,
+      "ru_name": "Очки Black White Moto"
+    },
+    {
+      "bone": 1,
+      "id": 14216,
+      "name": "Glasses Veyard",
+      "price": 394000,
+      "ru_name": "Очки Veyard"
+    },
+    {
+      "bone": 1,
+      "id": 14217,
+      "name": "Seam Ripper Snuggle Time",
+      "price": 7874016,
+      "ru_name": "Разрыватель швов"
+    },
+    {
+      "bone": 1,
+      "id": 14218,
+      "name": "Glasses Aviator",
+      "price": 394000,
+      "ru_name": "Очки Aviator"
+    },
+    {
+      "bone": 1,
+      "id": 14219,
+      "name": "Glasses Sie",
+      "price": 394000,
+      "ru_name": "Очки Sie"
+    },
+    {
+      "bone": 1,
+      "id": 14220,
+      "name": "Glasses Wunshego",
+      "price": 394000,
+      "ru_name": "Очки Wunshego"
+    },
+    {
+      "bone": 1,
+      "id": 14221,
+      "name": "Glasses Sun",
+      "price": 394000,
+      "ru_name": "Очки Sun"
+    },
+    {
+      "bone": 1,
+      "id": 14222,
+      "name": "Bag LV Hellow",
+      "price": 3937008,
+      "ru_name": "Сумка LV Hellow"
+    },
+    {
+      "bone": 1,
+      "id": 14223,
+      "name": "Cap Balaclava Neon Splash",
+      "price": 3937008,
+      "ru_name": "Кепка Neon Splash"
+    },
+    {
+      "bone": 1,
+      "id": 14224,
+      "name": "Cap Balaclava Azimov",
+      "price": 3937008,
+      "ru_name": "Кепка Azimov"
+    },
+    {
+      "bone": 1,
+      "id": 14225,
+      "name": "Cap Balaclava Peal Hood",
+      "price": 3937008,
+      "ru_name": "Кепка Peal Hood"
+    },
+    {
+      "bone": 1,
+      "id": 14226,
+      "name": "Balaclava Leopard",
+      "price": 3937008,
+      "ru_name": "Балаклава Leopard"
+    },
+    {
+      "bone": 1,
+      "id": 14227,
+      "name": "Balaclava Scarlet Warrior",
+      "price": 3937008,
+      "ru_name": "Балаклава Scarlet"
+    },
+    {
+      "bone": 1,
+      "id": 14228,
+      "name": "Phantom Balladeer",
+      "price": 3937008,
+      "ru_name": "Призрачный балладник"
+    },
+    {
+      "bone": 1,
+      "id": 14229,
+      "name": "Balaclava Empress Cloth",
+      "price": 3937008,
+      "ru_name": "Балаклава Empress"
+    },
+    {
+      "bone": 1,
+      "id": 14230,
+      "name": "Samurai Helmet",
+      "price": 6299212,
+      "ru_name": "Шлем самурая"
+    },
+    {
+      "bone": 1,
+      "id": 14231,
+      "name": "Glasses Round",
+      "price": 394000,
+      "ru_name": "Очки Round"
+    },
+    {
+      "bone": 1,
+      "id": 14232,
+      "name": "Glasses Solar",
+      "price": 394000,
+      "ru_name": "Очки Solar"
+    },
+    {
+      "bone": 1,
+      "id": 14233,
+      "name": "Glasses White Blue",
+      "price": 394000,
+      "ru_name": "Очки White Blue"
+    },
+    {
+      "bone": 1,
+      "id": 14234,
+      "name": "Glasses Metal Plastic",
+      "price": 394000,
+      "ru_name": "Очки Metal Plastic"
+    },
+    {
+      "bone": 1,
+      "id": 14235,
+      "name": "Glasses White Pink",
+      "price": 394000,
+      "ru_name": "Очки White Pink"
+    },
+    {
+      "bone": 1,
+      "id": 14236,
+      "name": "Glasses Sinchi",
+      "price": 394000,
+      "ru_name": "Очки Sinchi"
+    },
+    {
+      "bone": 1,
+      "id": 14237,
+      "name": "Glasses Mars",
+      "price": 394000,
+      "ru_name": "Очки Mars"
+    },
+    {
+      "bone": 5,
+      "id": 14238,
+      "name": "Bat Bunny",
+      "price": 1574803,
+      "ru_name": "Бита Bunny"
+    },
+    {
+      "bone": 0,
+      "id": 14239,
+      "name": "Vest Bunny",
+      "price": 6299212,
+      "ru_name": "Жилет Bunny"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14240,
+      "name": "Backpack Bunny",
+      "price": 3937008,
+      "ru_name": "Рюкзак Bunny"
+    },
+    {
+      "bone": 1,
+      "id": 14241,
+      "name": "Helmet Bunny",
+      "price": 6299212,
+      "ru_name": "Шлем Bunny"
+    },
+    {
+      "bone": 0,
+      "id": 14242,
+      "name": "Katana Red Special Ops R",
+      "price": 6299212,
+      "ru_name": "Катана Red Ops R"
+    },
+    {
+      "bone": 1,
+      "id": 14243,
+      "name": "Helmet Red Special Ops",
+      "price": 3937008,
+      "ru_name": "Шлем Red Ops"
+    },
+    {
+      "bone": 0,
+      "id": 14244,
+      "name": "Katana Red Special Ops L",
+      "price": 6299212,
+      "ru_name": "Катана Red Ops L"
+    },
+    {
+      "backpack_lvl": 1,
+      "bone": 0,
+      "id": 14245,
+      "name": "Backpack Red Special Ops",
+      "price": 3937008,
+      "ru_name": "Рюкзак Red Ops"
+    },
+    {
+      "bone": 0,
+      "id": 14246,
+      "name": "Katana Black Ninja R",
+      "price": 6299212,
+      "ru_name": "Катана Black Ninja R"
+    },
+    {
+      "bone": 1,
+      "id": 14247,
+      "name": "Helmet Black Ninja",
+      "price": 3937008,
+      "ru_name": "Шлем Black Ninja"
+    },
+    {
+      "bone": 0,
+      "id": 14248,
+      "name": "Katana Black Ninja L",
+      "price": 6299212,
+      "ru_name": "Катана Black Ninja L"
+    },
+    {
+      "bone": 0,
+      "id": 14249,
+      "name": "Bunny Black Ninja",
+      "price": 2362205,
+      "ru_name": "Игрушка Кролик Блэк Ниндзя"
+    },
+    {
+      "bone": 0,
+      "id": 14250,
+      "name": "Vest Black Ninja",
+      "price": 6299212,
+      "ru_name": "Жилет Black Ninja"
+    },
+    {
+      "bone": 2,
+      "id": 14251,
+      "name": "Shoulder Black Ninja L",
+      "price": 1574803,
+      "ru_name": "Доспех Black Ninja L"
+    },
+    {
+      "bone": 3,
+      "id": 14252,
+      "name": "Shoulder Black Ninja R",
+      "price": 1574803,
+      "ru_name": "Доспех Black Ninja R"
+    },
+    {
+      "bone": 4,
+      "id": 14258,
+      "name": "Rot Iron L",
+      "price": 7874016,
+      "ru_name": "Ржавое железо L"
+    },
+    {
+      "bone": 4,
+      "id": 14259,
+      "name": "Designs of the Dragon L",
+      "price": 11811024,
+      "ru_name": "Замыслы Дракона L"
     },
     {
       "bone": 0,
@@ -6773,7 +7507,7 @@
       "id": 18969,
       "name": "Men's Panama",
       "price": 75000,
-      "ru_name": "Панама"
+      "ru_name": "Панама 3"
     },
     {
       "bone": 1,
@@ -7833,5 +8567,5 @@
       "ru_name": "Рация"
     }
   ],
-  "version": 10
+  "version": 11
 }

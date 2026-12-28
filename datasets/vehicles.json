@@ -1053,7 +1053,7 @@
     {
       "class": "D",
       "id": 505,
-      "name": "Rancher",
+      "name": "Rancher Lure",
       "price": 880000,
       "replacement": 505,
       "speed": 77,
@@ -2283,7 +2283,7 @@
     {
       "class": "E",
       "id": 12516,
-      "name": "Audi RS6 Avant",
+      "name": "Audi RS6 C7",
       "price": 27559056,
       "replacement": 561,
       "speed": 120,
@@ -2684,7 +2684,7 @@
       "class": "Фуры",
       "id": 12556,
       "name": "Peterbilt 379",
-      "price": 43307088,
+      "price": 43307087,
       "replacement": 515,
       "speed": 83,
       "trunk": 0,
@@ -2833,7 +2833,7 @@
     {
       "class": "E",
       "id": 12571,
-      "name": "Volkswagen Scirroco",
+      "name": "Volkswagen Scirocco",
       "price": 15748032,
       "replacement": 496,
       "speed": 110,
@@ -2876,7 +2876,7 @@
       "name": "Lexus LC500 2021",
       "price": 39370080,
       "replacement": 558,
-      "speed": 125,
+      "speed": 121,
       "trunk": 12,
       "type": 0
     },
@@ -3311,7 +3311,7 @@
       "type": 0
     },
     {
-      "class": "Нет",
+      "class": "E",
       "id": 12619,
       "name": "Mercedes-Benz SL63 AMG",
       "price": 39370079,
@@ -3321,7 +3321,7 @@
       "type": 0
     },
     {
-      "class": "Нет",
+      "class": "E",
       "id": 12620,
       "name": "Mercedes GLS",
       "price": 47244095,
@@ -3525,7 +3525,7 @@
       "id": 12640,
       "name": "Ferrari LaFerrari",
       "price": 59055119,
-      "replacement": 582,
+      "replacement": 415,
       "speed": 130,
       "trunk": 12,
       "type": 0
@@ -3533,8 +3533,8 @@
     {
       "class": "E",
       "id": 12641,
-      "name": "Burrito New",
-      "price": 7874016,
+      "name": "Burrito Custom",
+      "price": 15748032,
       "replacement": 482,
       "speed": 87,
       "trunk": 30,
@@ -3624,7 +3624,7 @@
       "class": "E",
       "id": 12650,
       "name": "BMW XM G09",
-      "price": 47244095,
+      "price": 31496063,
       "replacement": 579,
       "speed": 120,
       "trunk": 24,
@@ -3644,7 +3644,7 @@
       "class": "E",
       "id": 12652,
       "name": "Honda NSX",
-      "price": 47244095,
+      "price": 31496063,
       "replacement": 415,
       "speed": 130,
       "trunk": 12,
@@ -3654,7 +3654,7 @@
       "class": "E",
       "id": 12653,
       "name": "Mini Cooper JCW GP",
-      "price": 31496063,
+      "price": 19685040,
       "replacement": 565,
       "speed": 120,
       "trunk": 18,
@@ -3664,7 +3664,7 @@
       "class": "E",
       "id": 12654,
       "name": "Mercedes-Benz GLS X167",
-      "price": 47244095,
+      "price": 31496063,
       "replacement": 579,
       "speed": 115,
       "trunk": 24,
@@ -3674,7 +3674,7 @@
       "class": "E",
       "id": 12655,
       "name": "Toyota Land Cruiser Prado J150",
-      "price": 31496063,
+      "price": 19685040,
       "replacement": 579,
       "speed": 112,
       "trunk": 24,
@@ -3751,7 +3751,7 @@
       "type": 0
     },
     {
-      "class": "Нет",
+      "class": "Воздушный транспорт",
       "id": 12663,
       "name": "Sikorsky MH-53",
       "price": 0,
@@ -3824,7 +3824,7 @@
       "class": "E",
       "id": 12670,
       "name": "Brabus 700 AMG E53",
-      "price": 51181103,
+      "price": 39370079,
       "replacement": 445,
       "speed": 130,
       "trunk": 12,
@@ -3834,7 +3834,7 @@
       "class": "E",
       "id": 12671,
       "name": "Brabus 730 AMG C63",
-      "price": 51181103,
+      "price": 39370079,
       "replacement": 561,
       "speed": 130,
       "trunk": 12,
@@ -3844,7 +3844,7 @@
       "class": "E",
       "id": 12672,
       "name": "Audi RS5 2026",
-      "price": 51181103,
+      "price": 39370079,
       "replacement": 560,
       "speed": 130,
       "trunk": 18,
@@ -3854,7 +3854,7 @@
       "class": "E",
       "id": 12673,
       "name": "Porsche Taycan 4S ST",
-      "price": 51181103,
+      "price": 39370079,
       "replacement": 561,
       "speed": 128,
       "trunk": 18,
@@ -3889,7 +3889,47 @@
       "speed": 130,
       "trunk": 12,
       "type": 0
+    },
+    {
+      "class": "E",
+      "id": 12677,
+      "name": "Lada Vesta",
+      "price": 7874016,
+      "replacement": 547,
+      "speed": 100,
+      "trunk": 12,
+      "type": 0
+    },
+    {
+      "class": "E",
+      "id": 12678,
+      "name": "Rolls-Royce Spectre",
+      "price": 62992126,
+      "replacement": 602,
+      "speed": 123,
+      "trunk": 12,
+      "type": 0
+    },
+    {
+      "class": "E",
+      "id": 12679,
+      "name": "Porsche 944 6x6 Concept",
+      "price": 78740158,
+      "replacement": 490,
+      "speed": 120,
+      "trunk": 24,
+      "type": 0
+    },
+    {
+      "class": "E",
+      "id": 12680,
+      "name": "Bugatti Atlantic Concept",
+      "price": 100000000,
+      "replacement": 429,
+      "speed": 145,
+      "trunk": 12,
+      "type": 0
     }
   ],
-  "version": 9
+  "version": 10
 }
